@@ -1,0 +1,82 @@
+[     1.0s    17MB] p(100000) done, 1151 bits
+[     6.8s    39MB] p(200000) done, 1635 bits
+[    17.0s    65MB] p(300000) done, 2006 bits
+[    29.3s    96MB] p(400000) done, 2320 bits
+[    46.6s   130MB] p(500000) done, 2596 bits
+[    67.8s   167MB] p(600000) done, 2845 bits
+[    91.6s   207MB] p(700000) done, 3074 bits
+[   117.1s   250MB] p(800000) done, 3288 bits
+[   152.9s   295MB] p(900000) done, 3489 bits
+[   202.2s   342MB] p(1000000) done, 3678 bits
+[   202.2s   342MB] partitions computed up to 1000000
+[   202.2s   342MB] known p(100): OK
+[   202.2s   342MB] known p(200): OK
+[   202.2s   342MB] known p(1000): OK
+[   202.2s   344MB] HRR spot checks: 50 values, 0 mismatches
+[   202.2s   352MB] total bits of prod p(1..N) ~ 2.446e+09
+[   243.2s  2367MB] split [1,1000001) at 630744 done
+[   280.3s  3889MB] split [1,630744) at 397943 done
+[   296.6s  3889MB] split [1,397943) at 251147 done
+[   305.7s  3889MB] split [1,251147) at 158563 done
+[   310.2s  3889MB] split [1,158563) at 100156 done
+[   343.7s  3889MB] split [158563,251147) at 207498 done
+[   381.0s  3889MB] split [251147,397943) at 328731 done
+[   385.2s  3889MB] split [251147,328731) at 291249 done
+[   417.9s  3889MB] split [328731,397943) at 364168 done
+[   467.3s  3889MB] split [397943,630744) at 520976 done
+[   476.6s  3889MB] split [397943,520976) at 461534 done
+[   481.1s  3889MB] split [397943,461534) at 430332 done
+[   512.1s  3889MB] split [461534,520976) at 491708 done
+[   545.1s  3889MB] split [520976,630744) at 577177 done
+[   549.1s  3889MB] split [520976,577177) at 549439 done
+[   579.8s  3889MB] split [577177,630744) at 604260 done
+[   646.9s  4263MB] split [630744,1000001) at 825885 done
+[   666.3s  4263MB] split [630744,825885) at 731602 done
+[   674.8s  4263MB] split [630744,731602) at 682113 done
+[   679.0s  4263MB] split [630744,682113) at 656682 done
+[   712.0s  4263MB] split [682113,731602) at 707076 done
+[   749.9s  4263MB] split [731602,825885) at 779462 done
+[   754.3s  4263MB] split [731602,779462) at 755723 done
+[   787.6s  4263MB] split [779462,825885) at 802843 done
+[   832.9s  4263MB] split [825885,1000001) at 915030 done
+[   841.8s  4263MB] split [825885,915030) at 871032 done
+[   846.5s  4263MB] split [825885,871032) at 848610 done
+[   881.6s  4263MB] split [871032,915030) at 893168 done
+[   923.3s  4263MB] split [915030,1000001) at 957990 done
+[   927.7s  4263MB] split [915030,957990) at 936634 done
+[   960.8s  4263MB] split [957990,1000001) at 979109 done
+[   991.1s  4263MB] tree done, 1000000 leaves
+[   993.7s  4263MB] check n=1000: (P mod p^2)/p == tree value
+[   996.7s  4263MB] check n=5000: (P mod p^2)/p == tree value
+[  1000.3s  4263MB] check n=20000: (P mod p^2)/p == tree value
+[  1004.7s  4263MB] check n=50000: (P mod p^2)/p == tree value
+[  1009.4s  4263MB] check n=99999: (P mod p^2)/p == tree value
+[  1013.7s  4263MB] check n=100000: (P mod p^2)/p == tree value
+[  1019.1s  4263MB] check n=299999: (P mod p^2)/p == tree value
+[  1026.7s  4263MB] check n=300000: (P mod p^2)/p == tree value
+[  1035.6s  4263MB] check n=500000: (P mod p^2)/p == tree value
+[  1044.1s  4263MB] check n=999999: (P mod p^2)/p == tree value
+[  1051.6s  4263MB] check n=1000000: (P mod p^2)/p == tree value
+[  1056.6s  4263MB] check n=302666: (P mod p^2)/p == tree value
+[  1061.3s  4263MB] check n=120383: (P mod p^2)/p == tree value
+[  1066.7s  4263MB] check n=335232: (P mod p^2)/p == tree value
+[  1075.3s  4263MB] check n=721828: (P mod p^2)/p == tree value
+[  1080.3s  4263MB] check n=217304: (P mod p^2)/p == tree value
+[  1083.9s  4263MB] check n=34597: (P mod p^2)/p == tree value
+[  1090.5s  4263MB] check n=453485: (P mod p^2)/p == tree value
+[  1096.2s  4263MB] check n=367886: (P mod p^2)/p == tree value
+[  1096.5s  4263MB] n with no private prime (u_n=1): 200
+no-private list: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 102 103 104 105 107 109 110 115 116 117 118 120 122 124 125 126 127 128 129 130 131 133 134 135 136 137 138 141 144 145 146 147 149 150 152 153 155 156 158 159 160 164 165 166 167 171 173 174 179 180 182 185 187 189 190 201 202 207 209 210 213 214 215 221 223 225 230 233 239 243 254 255 261 273 274 280 281 294 304 312 329 331 334 344 347 359 368 374 376 383 386 387 393 424 434 436 445 450 481 488 618 789
+RESULT n<=1000000 with NO new prime: 1 7 8 9 10 11 12 14 15 16 17 18 19 21 24 33 38 39 82 97
+[  1096.5s  4263MB] count=20 (largest n without private prime: 789)
+[  1096.5s  4263MB] c_1000 mod (2^61-1) = 702756681480126776, bits(c_n)=96, bits(p(n))=105, bits(u_n)=96, p(n) mod M61=1678019938100056892
+[  1096.5s  4263MB] c_5000 mod (2^61-1) = 50084799255926082, bits(c_n)=228, bits(p(n))=247, bits(u_n)=213, p(n) mod M61=997652820689794907
+[  1096.5s  4263MB] c_20000 mod (2^61-1) = 1208138052198103020, bits(c_n)=492, bits(p(n))=507, bits(u_n)=492, p(n) mod M61=1141894026616462335
+[  1096.5s  4263MB] c_50000 mod (2^61-1) = 963579800221074173, bits(c_n)=810, bits(p(n))=810, bits(u_n)=792, p(n) mod M61=963579800221074173
+[  1096.6s  4263MB] c_99999 mod (2^61-1) = 699764164238647637, bits(c_n)=1126, bits(p(n))=1151, bits(u_n)=1126, p(n) mod M61=1846421194811177963
+[  1096.7s  4263MB] c_100000 mod (2^61-1) = 1616426297607647533, bits(c_n)=1143, bits(p(n))=1151, bits(u_n)=1143, p(n) mod M61=1031897868136555579
+[  1097.3s  4263MB] c_299999 mod (2^61-1) = 1880467598967148118, bits(c_n)=1970, bits(p(n))=2006, bits(u_n)=1970, p(n) mod M61=2020363957103068994
+[  1097.9s  4263MB] c_300000 mod (2^61-1) = 466309920794564818, bits(c_n)=2001, bits(p(n))=2006, bits(u_n)=2001, p(n) mod M61=1630289115215865705
+[  1099.3s  4263MB] c_500000 mod (2^61-1) = 617987800264006408, bits(c_n)=2567, bits(p(n))=2596, bits(u_n)=2567, p(n) mod M61=1988637771781725524
+[  1105.6s  4263MB] c_999999 mod (2^61-1) = 698988943586503792, bits(c_n)=3655, bits(p(n))=3678, bits(u_n)=3655, p(n) mod M61=974339829491883114
+[  1111.4s  4263MB] c_1000000 mod (2^61-1) = 496132065611735597, bits(c_n)=3674, bits(p(n))=3678, bits(u_n)=3674, p(n) mod M61=2012848153370158893
